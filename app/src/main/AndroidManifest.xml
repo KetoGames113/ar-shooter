@@ -19,9 +19,9 @@
     package="com.google.ar.core.examples.java.helloar">
 
   <uses-permission android:name="android.permission.CAMERA"/>
-  <!-- Required to post notifications for Android T+ devices -->
+  
 
-  <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+  <uses-permission android:name="android.permission.VIBRATE" />
   <!-- Google Play assumes that certain hardware related permissions indicate that the underlying
        hardware features are required by default.
        (https://developer.android.com/topic/arc/manifest.html#implied-features). -->
@@ -42,10 +42,10 @@
 
     <activity
         android:name="com.google.ar.core.examples.java.helloar.HelloArActivity"
-        android:configChanges="orientation|screenSize"
+        android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
         android:exported="true"
         android:theme="@style/Theme.AppCompat.NoActionBar"
-        android:screenOrientation="locked">
+        android:screenOrientation="portrait">
       <intent-filter>
         <action android:name="android.intent.action.MAIN"/>
         <category android:name="android.intent.category.LAUNCHER"/>
