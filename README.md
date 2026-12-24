@@ -2,7 +2,7 @@
 لعبة تصويب بالواقع المعزز لأندرويد (ARCore). مبنية على مثال hello_ar_java من Google (رخصة Apache 2.0).
 
 ## تنزيل التطبيق
-افتح تبويب Actions، ادخل آخر بناء ناجح، ونزّل ar-shooter-apk ثم فك الضغط وثبّت الملف.
+نزّل ar-shooter.apk من [آخر إصدار](https://github.com/KetoGames113/ar-shooter/releases/latest) وثبّته.
 
 ## طريقة اللعب
 1. حرّك الموبايل ببطء حتى تظهر حدود الأرض والحيطان.
